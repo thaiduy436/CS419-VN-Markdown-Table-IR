@@ -1,0 +1,7 @@
+{
+  "source": "gla.ac.uk:cran.tar.gz",
+  "num_docs": 1400,
+  "num_queries": 225,
+  "num_queries_with_qrels": 225,
+  "total_relevant_pairs": 1612
+}

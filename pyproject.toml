@@ -1,0 +1,60 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cog-tabir"
+version = "1.0.0"
+authors = [{ name = "thaiduy436" }]
+description = "CoG-TabIR: Coordinate-Grounded Hybrid Retrieval and Distilled Native-Markdown Row Reordering for Table Search"
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+keywords = [
+    "information-retrieval",
+    "table-retrieval",
+    "markdown-tables",
+    "vietnamese-nlp",
+    "bm25f",
+    "cross-encoder",
+    "knowledge-distillation",
+]
+dependencies = [
+    "numpy>=1.26.0",
+    "pandas>=2.1.0",
+    "pyarrow>=14.0.0",
+    "scipy>=1.11.0",
+    "scikit-learn>=1.3.0",
+    "matplotlib>=3.8.0",
+    "seaborn>=0.13.0",
+    "datasets>=2.18.0",
+    "huggingface_hub>=0.22.0",
+    "streamlit>=1.32.0",
+    "tqdm>=4.66.0",
+    "rich>=13.7.0",
+]
+
+[project.optional-dependencies]
+gpu = [
+    "torch>=2.2.0",
+    "transformers>=4.51.0",
+    "faiss-cpu>=1.8.0",
+]
+dev = [
+    "pytest>=8.0.0",
+    "ruff>=0.6.0",
+]
+
+[tool.setuptools]
+package-dir = { "" = "src" }
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py310"

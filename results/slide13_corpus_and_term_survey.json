@@ -1,0 +1,639 @@
+{
+  "cranfield": {
+    "language": "Tiếng Anh (English)",
+    "domain": "Kỹ thuật Hàng không & Khí động lực học (Aerodynamics, Cranfield University)",
+    "num_docs": 1400,
+    "num_queries": 225,
+    "doc_len_chars": {
+      "mean": 1105.05,
+      "median": 989.5,
+      "min": 0,
+      "max": 4283,
+      "p95": 2104.1
+    },
+    "doc_len_tokens": {
+      "mean": 164.46,
+      "median": 145.0,
+      "min": 0,
+      "max": 656,
+      "p95": 320.0
+    },
+    "query_len_chars": {
+      "mean": 113.62,
+      "median": 106.0,
+      "min": 39,
+      "max": 266,
+      "p95": 189.2
+    },
+    "query_len_tokens": {
+      "mean": 16.44,
+      "median": 16.0,
+      "min": 5,
+      "max": 42,
+      "p95": 28.8
+    },
+    "rel_docs_per_query": {
+      "mean": 7.16,
+      "median": 6.0,
+      "min": 1,
+      "max": 39,
+      "p95": 16.0
+    },
+    "total_qrel_pairs": 1612,
+    "graded_relevance": true,
+    "grade_distribution": {
+      "1": 363,
+      "2": 734,
+      "3": 387,
+      "4": 128
+    },
+    "term_selection": {
+      "num_docs": 1400,
+      "raw_unique_terms": 6085,
+      "selected_unique_terms": 3227,
+      "retention_ratio": 0.5303,
+      "reduction_ratio": 0.4697,
+      "pruned_high_df_count": 1,
+      "pruned_low_df_count": 2857,
+      "protected_kept_count": 0,
+      "max_df_ratio": 0.5,
+      "min_df": 2,
+      "pruned_high_df_terms": [
+        {
+          "term": "flow",
+          "df": 715,
+          "df_ratio": 0.5107
+        }
+      ],
+      "top_resolution_terms": [
+        {
+          "term": "vortex",
+          "df": 31,
+          "resolution_power": 12.8611
+        },
+        {
+          "term": "pure",
+          "df": 31,
+          "resolution_power": 12.8611
+        },
+        {
+          "term": "thermodynam",
+          "df": 31,
+          "resolution_power": 12.8611
+        },
+        {
+          "term": "missil",
+          "df": 31,
+          "resolution_power": 12.8611
+        },
+        {
+          "term": "short",
+          "df": 31,
+          "resolution_power": 12.8611
+        },
+        {
+          "term": "wedg",
+          "df": 31,
+          "resolution_power": 12.8611
+        },
+        {
+          "term": "satellit",
+          "df": 31,
+          "resolution_power": 12.8611
+        },
+        {
+          "term": "reaction",
+          "df": 31,
+          "resolution_power": 12.8611
+        },
+        {
+          "term": "fact",
+          "df": 31,
+          "resolution_power": 12.8611
+        },
+        {
+          "term": "outsid",
+          "df": 31,
+          "resolution_power": 12.8611
+        },
+        {
+          "term": "concentr",
+          "df": 31,
+          "resolution_power": 12.8611
+        },
+        {
+          "term": "chart",
+          "df": 31,
+          "resolution_power": 12.8611
+        },
+        {
+          "term": "neglig",
+          "df": 31,
+          "resolution_power": 12.8611
+        },
+        {
+          "term": "enthalpi",
+          "df": 31,
+          "resolution_power": 12.8611
+        },
+        {
+          "term": "nearli",
+          "df": 31,
+          "resolution_power": 12.8611
+        },
+        {
+          "term": "blade",
+          "df": 31,
+          "resolution_power": 12.8611
+        },
+        {
+          "term": "current",
+          "df": 30,
+          "resolution_power": 12.861
+        },
+        {
+          "term": "brief",
+          "df": 30,
+          "resolution_power": 12.861
+        },
+        {
+          "term": "quit",
+          "df": 30,
+          "resolution_power": 12.861
+        },
+        {
+          "term": "fundament",
+          "df": 30,
+          "resolution_power": 12.861
+        },
+        {
+          "term": "aerofoil",
+          "df": 30,
+          "resolution_power": 12.861
+        },
+        {
+          "term": "least",
+          "df": 30,
+          "resolution_power": 12.861
+        },
+        {
+          "term": "height",
+          "df": 30,
+          "resolution_power": 12.861
+        },
+        {
+          "term": "airplan",
+          "df": 30,
+          "resolution_power": 12.861
+        },
+        {
+          "term": "knowledg",
+          "df": 30,
+          "resolution_power": 12.861
+        },
+        {
+          "term": "regim",
+          "df": 30,
+          "resolution_power": 12.861
+        },
+        {
+          "term": "plastic",
+          "df": 30,
+          "resolution_power": 12.861
+        },
+        {
+          "term": "rocket",
+          "df": 30,
+          "resolution_power": 12.861
+        },
+        {
+          "term": "place",
+          "df": 32,
+          "resolution_power": 12.859
+        },
+        {
+          "term": "step",
+          "df": 32,
+          "resolution_power": 12.859
+        }
+      ],
+      "df_histogram": {
+        "df=1": 2857,
+        "df=2..5": 1566,
+        "df=6..20": 871,
+        "df=21..100": 589,
+        "df=101..1000": 202,
+        "df>1000": 0
+      },
+      "luhn_curve_bins": [
+        {
+          "df_lo": 1,
+          "df_hi": 1,
+          "mean_df": 1.0,
+          "log10_df": 0.0,
+          "mean_rp": 4.7374,
+          "term_count": 2857
+        },
+        {
+          "df_lo": 2,
+          "df_hi": 3,
+          "mean_df": 2.31,
+          "log10_df": 0.363,
+          "mean_rp": 7.3535,
+          "term_count": 1144
+        },
+        {
+          "df_lo": 4,
+          "df_hi": 10,
+          "mean_df": 6.22,
+          "log10_df": 0.794,
+          "mean_rp": 10.3238,
+          "term_count": 906
+        },
+        {
+          "df_lo": 11,
+          "df_hi": 30,
+          "mean_df": 18.19,
+          "log10_df": 1.26,
+          "mean_rp": 12.4543,
+          "term_count": 578
+        },
+        {
+          "df_lo": 31,
+          "df_hi": 100,
+          "mean_df": 54.72,
+          "log10_df": 1.738,
+          "mean_rp": 12.4311,
+          "term_count": 398
+        },
+        {
+          "df_lo": 101,
+          "df_hi": 300,
+          "mean_df": 160.9,
+          "log10_df": 2.207,
+          "mean_rp": 9.7997,
+          "term_count": 176
+        },
+        {
+          "df_lo": 301,
+          "df_hi": 1000,
+          "mean_df": 416.23,
+          "log10_df": 2.619,
+          "mean_rp": 5.2953,
+          "term_count": 26
+        }
+      ]
+    }
+  },
+  "gntrvn": {
+    "language": "Tiếng Việt (Vietnamese)",
+    "domain": "Đa lĩnh vực: Bảng biểu Markdown tiếng Việt (tài chính, hành chính, thống kê, kỹ thuật, giáo dục)",
+    "num_docs": 44678,
+    "num_train_qrels_total": 143106,
+    "num_test_qrels_total": 35791,
+    "num_dev_queries_eval": 300,
+    "num_test_queries_eval": 1000,
+    "doc_len_chars": {
+      "mean": 1263.6,
+      "median": 1226.0,
+      "min": 69,
+      "max": 4069,
+      "p95": 1974.0
+    },
+    "doc_len_words": {
+      "mean": 267.29,
+      "median": 259.0,
+      "min": 11,
+      "max": 744,
+      "p95": 420.0
+    },
+    "dev_query_len_chars": {
+      "mean": 85.02,
+      "median": 81.0,
+      "min": 37,
+      "max": 165,
+      "p95": 130.1
+    },
+    "dev_query_len_words": {
+      "mean": 19.55,
+      "median": 19.0,
+      "min": 9,
+      "max": 37,
+      "p95": 29.0
+    },
+    "test_query_len_chars": {
+      "mean": 88.23,
+      "median": 85.0,
+      "min": 32,
+      "max": 189,
+      "p95": 131.0
+    },
+    "test_query_len_words": {
+      "mean": 20.19,
+      "median": 20.0,
+      "min": 7,
+      "max": 42,
+      "p95": 30.0
+    },
+    "rel_docs_per_query_test": {
+      "mean": 1.0,
+      "median": 1.0,
+      "min": 1,
+      "max": 1,
+      "p95": 1.0
+    },
+    "graded_relevance": false,
+    "relevance_scale": "Nhị phân {0, 1} (mỗi truy vấn ánh xạ đúng 1 tài liệu chứa bảng đích)",
+    "term_selection": {
+      "num_docs": 44678,
+      "raw_unique_terms": 70246,
+      "selected_unique_terms": 62556,
+      "retention_ratio": 0.8905,
+      "reduction_ratio": 0.1095,
+      "pruned_high_df_count": 7,
+      "pruned_low_df_count": 7683,
+      "protected_kept_count": 32042,
+      "max_df_ratio": 0.45,
+      "min_df": 2,
+      "pruned_high_df_terms": [
+        {
+          "term": "bảng",
+          "df": 42877,
+          "df_ratio": 0.9597
+        },
+        {
+          "term": "thấy",
+          "df": 26637,
+          "df_ratio": 0.5962
+        },
+        {
+          "term": "quản_lý",
+          "df": 25646,
+          "df_ratio": 0.574
+        },
+        {
+          "term": "tên",
+          "df": 24533,
+          "df_ratio": 0.5491
+        },
+        {
+          "term": "ngày",
+          "df": 22973,
+          "df_ratio": 0.5142
+        },
+        {
+          "term": "stt",
+          "df": 21635,
+          "df_ratio": 0.4842
+        },
+        {
+          "term": "chi",
+          "df": 20764,
+          "df_ratio": 0.4647
+        }
+      ],
+      "top_resolution_terms": [
+        {
+          "term": "md:10-20",
+          "df": 196,
+          "resolution_power": 28.544
+        },
+        {
+          "term": "thờ",
+          "df": 196,
+          "resolution_power": 28.544
+        },
+        {
+          "term": "tháp",
+          "df": 196,
+          "resolution_power": 28.544
+        },
+        {
+          "term": "140,000,000",
+          "df": 196,
+          "resolution_power": 28.544
+        },
+        {
+          "term": "md:07-22",
+          "df": 197,
+          "resolution_power": 28.544
+        },
+        {
+          "term": "1600",
+          "df": 197,
+          "resolution_power": 28.544
+        },
+        {
+          "term": "xếp_hạng",
+          "df": 195,
+          "resolution_power": 28.544
+        },
+        {
+          "term": "bì",
+          "df": 195,
+          "resolution_power": 28.544
+        },
+        {
+          "term": "đai",
+          "df": 195,
+          "resolution_power": 28.544
+        },
+        {
+          "term": "diệt",
+          "df": 195,
+          "resolution_power": 28.544
+        },
+        {
+          "term": "chảy",
+          "df": 195,
+          "resolution_power": 28.544
+        },
+        {
+          "term": "code:sp010",
+          "df": 195,
+          "resolution_power": 28.544
+        },
+        {
+          "term": "dâu",
+          "df": 195,
+          "resolution_power": 28.544
+        },
+        {
+          "term": "2024-01-10",
+          "df": 195,
+          "resolution_power": 28.544
+        },
+        {
+          "term": "sp010",
+          "df": 195,
+          "resolution_power": 28.544
+        },
+        {
+          "term": "mịn",
+          "df": 198,
+          "resolution_power": 28.544
+        },
+        {
+          "term": "md:07-06",
+          "df": 198,
+          "resolution_power": 28.544
+        },
+        {
+          "term": "táo",
+          "df": 198,
+          "resolution_power": 28.544
+        },
+        {
+          "term": "code:e5",
+          "df": 198,
+          "resolution_power": 28.544
+        },
+        {
+          "term": "250.000",
+          "df": 198,
+          "resolution_power": 28.544
+        },
+        {
+          "term": "bi",
+          "df": 198,
+          "resolution_power": 28.544
+        },
+        {
+          "term": "date:2024-01-10",
+          "df": 198,
+          "resolution_power": 28.544
+        },
+        {
+          "term": "160,000,000",
+          "df": 194,
+          "resolution_power": 28.5439
+        },
+        {
+          "term": "2023-06-01",
+          "df": 194,
+          "resolution_power": 28.5439
+        },
+        {
+          "term": "date:2024-07-06",
+          "df": 194,
+          "resolution_power": 28.5439
+        },
+        {
+          "term": "súng",
+          "df": 194,
+          "resolution_power": 28.5439
+        },
+        {
+          "term": "d4",
+          "df": 194,
+          "resolution_power": 28.5439
+        },
+        {
+          "term": "cậy",
+          "df": 199,
+          "resolution_power": 28.5438
+        },
+        {
+          "term": "4000000",
+          "df": 199,
+          "resolution_power": 28.5438
+        },
+        {
+          "term": "ngồi",
+          "df": 199,
+          "resolution_power": 28.5438
+        }
+      ],
+      "df_histogram": {
+        "df=1": 39725,
+        "df=2..5": 16999,
+        "df=6..20": 6787,
+        "df=21..100": 3435,
+        "df=101..1000": 2426,
+        "df>1000": 874
+      },
+      "luhn_curve_bins": [
+        {
+          "df_lo": 1,
+          "df_hi": 1,
+          "mean_df": 1.0,
+          "log10_df": 0.0,
+          "mean_rp": 7.1405,
+          "term_count": 39725
+        },
+        {
+          "df_lo": 2,
+          "df_hi": 3,
+          "mean_df": 2.33,
+          "log10_df": 0.367,
+          "mean_rp": 11.5283,
+          "term_count": 12901
+        },
+        {
+          "df_lo": 4,
+          "df_hi": 10,
+          "mean_df": 6.01,
+          "log10_df": 0.779,
+          "mean_rp": 16.8935,
+          "term_count": 8307
+        },
+        {
+          "df_lo": 11,
+          "df_hi": 30,
+          "mean_df": 17.78,
+          "log10_df": 1.25,
+          "mean_rp": 22.5817,
+          "term_count": 3697
+        },
+        {
+          "df_lo": 31,
+          "df_hi": 100,
+          "mean_df": 55.77,
+          "log10_df": 1.746,
+          "mean_rp": 26.6711,
+          "term_count": 2316
+        },
+        {
+          "df_lo": 101,
+          "df_hi": 300,
+          "mean_df": 173.38,
+          "log10_df": 2.239,
+          "mean_rp": 28.4057,
+          "term_count": 1406
+        },
+        {
+          "df_lo": 301,
+          "df_hi": 1000,
+          "mean_df": 563.1,
+          "log10_df": 2.751,
+          "mean_rp": 27.3526,
+          "term_count": 1020
+        },
+        {
+          "df_lo": 1001,
+          "df_hi": 3000,
+          "mean_df": 1701.86,
+          "log10_df": 3.231,
+          "mean_rp": 23.4955,
+          "term_count": 558
+        },
+        {
+          "df_lo": 3001,
+          "df_hi": 10000,
+          "mean_df": 4958.9,
+          "log10_df": 3.695,
+          "mean_rp": 16.9158,
+          "term_count": 258
+        },
+        {
+          "df_lo": 10001,
+          "df_hi": 44678,
+          "mean_df": 16044.33,
+          "log10_df": 4.205,
+          "mean_rp": 7.017,
+          "term_count": 58
+        }
+      ]
+    }
+  }
+}

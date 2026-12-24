@@ -1,0 +1,200 @@
+{
+  "dataset_id": "GreenNode/GreenNode-Table-Markdown-Retrieval-VN",
+  "repo_files": [
+    ".gitattributes",
+    "README.md",
+    "corpus.jsonl",
+    "corpus/test-00000-of-00001.parquet",
+    "qrels/test-00000-of-00001.parquet",
+    "qrels/test.jsonl",
+    "qrels/test.tsv",
+    "qrels/train.jsonl",
+    "qrels/train.tsv",
+    "queries.jsonl",
+    "queries/test-00000-of-00001.parquet"
+  ],
+  "splits": {
+    "corpus.parquet": {
+      "source_file": "corpus.jsonl",
+      "num_rows": 44678,
+      "columns": [
+        "_id",
+        "text",
+        "title"
+      ],
+      "samples": [
+        {
+          "_id": "de268958-9589-4bff-a24f-a25d80e222ee",
+          "text": "Dưới đây là bảng thông số kỹ thuật cho biến dòng:\n| Model | Dòng vào (A) | Dòng ra (A) | Tần số (Hz) | Điện áp (V) | Công suất (W) |\n|-------|--------------|-------------|-------------|--------------|---------------|\n| M1    | 10           | 5           | 50          | 220          | 1100          |\n| M2    | 15           | 7.5         | 60        ...",
+          "title": "None"
+        },
+        {
+          "_id": "cb4d4ea6-7083-4feb-b544-0f487ab2113e",
+          "text": "| Kích thước Menu | Mã hóa | Mô tả | Ví dụ |\n| --- | --- | --- | --- |\n| Nhỏ | 001 | Dùng cho các không gian hẹp, tối đa 10 mục | Menu của quầy bar nhỏ |\n| Trung bình | 002 | Phù hợp với nhà hàng có khoảng 30-50 món ăn | Menu của nhà hàng lẩu |\n| Lớn | 003 | Dành cho nhà hàng lớn với thực đơn phong phú, trên 50 món | Menu của nhà hàng buffet |\n| Rấ...",
+          "title": "None"
+        },
+        {
+          "_id": "6b041d79-7dbd-4cea-bb9e-9da48f5d93e9",
+          "text": "| STT | Mục tiêu | Hoạt động chi tiết | Thời gian thực hiện | Người chịu trách nhiệm |\n| --- | --- | --- | --- | --- |\n| 1 | Tối ưu hóa kho hàng | Đánh giá lại quy trình lưu trữ, phân loại sản phẩm | Tháng thứ nhất | Quản lý kho |\n| 2 |       | Sử dụng phần mềm quản lý kho để theo dõi tồn kho | Tháng thứ hai | Nhân viên IT |\n| 3 |       | Đào tạo n...",
+          "title": "None"
+        }
+      ]
+    },
+    "corpus_test-00000-of-00001.parquet": {
+      "source_file": "corpus/test-00000-of-00001.parquet",
+      "num_rows": 44678,
+      "columns": [
+        "id",
+        "title",
+        "text"
+      ],
+      "samples": [
+        {
+          "id": "de268958-9589-4bff-a24f-a25d80e222ee",
+          "title": "None",
+          "text": "Dưới đây là bảng thông số kỹ thuật cho biến dòng:\n| Model | Dòng vào (A) | Dòng ra (A) | Tần số (Hz) | Điện áp (V) | Công suất (W) |\n|-------|--------------|-------------|-------------|--------------|---------------|\n| M1    | 10           | 5           | 50          | 220          | 1100          |\n| M2    | 15           | 7.5         | 60        ..."
+        },
+        {
+          "id": "cb4d4ea6-7083-4feb-b544-0f487ab2113e",
+          "title": "None",
+          "text": "| Kích thước Menu | Mã hóa | Mô tả | Ví dụ |\n| --- | --- | --- | --- |\n| Nhỏ | 001 | Dùng cho các không gian hẹp, tối đa 10 mục | Menu của quầy bar nhỏ |\n| Trung bình | 002 | Phù hợp với nhà hàng có khoảng 30-50 món ăn | Menu của nhà hàng lẩu |\n| Lớn | 003 | Dành cho nhà hàng lớn với thực đơn phong phú, trên 50 món | Menu của nhà hàng buffet |\n| Rấ..."
+        },
+        {
+          "id": "6b041d79-7dbd-4cea-bb9e-9da48f5d93e9",
+          "title": "None",
+          "text": "| STT | Mục tiêu | Hoạt động chi tiết | Thời gian thực hiện | Người chịu trách nhiệm |\n| --- | --- | --- | --- | --- |\n| 1 | Tối ưu hóa kho hàng | Đánh giá lại quy trình lưu trữ, phân loại sản phẩm | Tháng thứ nhất | Quản lý kho |\n| 2 |       | Sử dụng phần mềm quản lý kho để theo dõi tồn kho | Tháng thứ hai | Nhân viên IT |\n| 3 |       | Đào tạo n..."
+        }
+      ]
+    },
+    "qrels_test-00000-of-00001.parquet": {
+      "source_file": "qrels/test-00000-of-00001.parquet",
+      "num_rows": 35791,
+      "columns": [
+        "query-id",
+        "corpus-id",
+        "score"
+      ],
+      "samples": [
+        {
+          "query-id": "ed30ab51-15d5-4677-8c9e-02eb5b1149ad-2",
+          "corpus-id": "ed30ab51-15d5-4677-8c9e-02eb5b1149ad",
+          "score": 1
+        },
+        {
+          "query-id": "6028804e-16ff-4ea5-a171-7bbc4799aecd-1",
+          "corpus-id": "6028804e-16ff-4ea5-a171-7bbc4799aecd",
+          "score": 1
+        },
+        {
+          "query-id": "88051424-e177-49e0-a779-9155e7a37120-2",
+          "corpus-id": "88051424-e177-49e0-a779-9155e7a37120",
+          "score": 1
+        }
+      ]
+    },
+    "qrels_test.parquet": {
+      "source_file": "qrels/test.tsv",
+      "num_rows": 35791,
+      "columns": [
+        "Unnamed: 0",
+        "corpus-id",
+        "query-id",
+        "score"
+      ],
+      "samples": [
+        {
+          "Unnamed: 0": 20,
+          "corpus-id": "5f7af610-f952-4882-b0f1-92bcafa1f716",
+          "query-id": "5f7af610-f952-4882-b0f1-92bcafa1f716-0",
+          "score": 1
+        },
+        {
+          "Unnamed: 0": 21,
+          "corpus-id": "5f7af610-f952-4882-b0f1-92bcafa1f716",
+          "query-id": "5f7af610-f952-4882-b0f1-92bcafa1f716-1",
+          "score": 1
+        },
+        {
+          "Unnamed: 0": 22,
+          "corpus-id": "5f7af610-f952-4882-b0f1-92bcafa1f716",
+          "query-id": "5f7af610-f952-4882-b0f1-92bcafa1f716-2",
+          "score": 1
+        }
+      ]
+    },
+    "qrels_train.parquet": {
+      "source_file": "qrels/train.tsv",
+      "num_rows": 143106,
+      "columns": [
+        "Unnamed: 0",
+        "corpus-id",
+        "query-id",
+        "score"
+      ],
+      "samples": [
+        {
+          "Unnamed: 0": 0,
+          "corpus-id": "de268958-9589-4bff-a24f-a25d80e222ee",
+          "query-id": "de268958-9589-4bff-a24f-a25d80e222ee-0",
+          "score": 1
+        },
+        {
+          "Unnamed: 0": 1,
+          "corpus-id": "de268958-9589-4bff-a24f-a25d80e222ee",
+          "query-id": "de268958-9589-4bff-a24f-a25d80e222ee-1",
+          "score": 1
+        },
+        {
+          "Unnamed: 0": 2,
+          "corpus-id": "de268958-9589-4bff-a24f-a25d80e222ee",
+          "query-id": "de268958-9589-4bff-a24f-a25d80e222ee-2",
+          "score": 1
+        }
+      ]
+    },
+    "queries.parquet": {
+      "source_file": "queries.jsonl",
+      "num_rows": 178897,
+      "columns": [
+        "_id",
+        "text"
+      ],
+      "samples": [
+        {
+          "_id": "de268958-9589-4bff-a24f-a25d80e222ee-0",
+          "text": "Tần số hoạt động của model M1 là gì?"
+        },
+        {
+          "_id": "de268958-9589-4bff-a24f-a25d80e222ee-1",
+          "text": "Model nào có công suất lớn nhất trong số tất cả các model được liệt kê?"
+        },
+        {
+          "_id": "de268958-9589-4bff-a24f-a25d80e222ee-2",
+          "text": "Điện áp hoạt động của model M3 và M4 là bao nhiêu?"
+        }
+      ]
+    },
+    "queries_test-00000-of-00001.parquet": {
+      "source_file": "queries/test-00000-of-00001.parquet",
+      "num_rows": 35791,
+      "columns": [
+        "id",
+        "text"
+      ],
+      "samples": [
+        {
+          "id": "5f7af610-f952-4882-b0f1-92bcafa1f716-0",
+          "text": "Loại chi tiêu nào đã tiêu tốn nhiều tiền nhất trong bảng này?"
+        },
+        {
+          "id": "5f7af610-f952-4882-b0f1-92bcafa1f716-1",
+          "text": "So sánh giữa thu nhập và chi tiêu, liệu có bất kỳ ngày nào mà chi tiêu vượt quá thu nhập không?"
+        },
+        {
+          "id": "5f7af610-f952-4882-b0f1-92bcafa1f716-2",
+          "text": "Hóa đơn nào hiện tại vẫn chưa được thanh toán?"
+        }
+      ]
+    }
+  }
+}

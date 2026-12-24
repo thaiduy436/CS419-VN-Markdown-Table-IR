@@ -1,0 +1,71 @@
+{
+  "source": "1,000 real uniform GN-TRVN Test (query, gold_doc) pairs (seed=42; exact same split as run_experiments.py)",
+  "n_pairs": 1000,
+  "note": "Standalone compression uses default icf=2.0 when corpus index is omitted; exact GPU run uses global 44,678-doc ICF >= 1.2.",
+  "chars": {
+    "raw_markdown": {
+      "mean": 1248.9,
+      "median": 1207.5,
+      "p95": 1951.1
+    },
+    "sct_rep": {
+      "mean": 1340.7,
+      "median": 1446.5,
+      "p95": 1603.0
+    },
+    "phi_row_top3": {
+      "mean": 890.6,
+      "median": 861.0,
+      "p95": 1341.2
+    },
+    "phi_row_val_top3": {
+      "mean": 902.8,
+      "median": 876.0,
+      "p95": 1345.0
+    }
+  },
+  "whitespace_words": {
+    "raw_markdown": {
+      "mean": 268.1,
+      "median": 258.0,
+      "p95": 417.0
+    },
+    "sct_rep": {
+      "mean": 252.5,
+      "median": 266.0,
+      "p95": 326.0
+    },
+    "phi_row_top3": {
+      "mean": 175.0,
+      "median": 168.0,
+      "p95": 269.0
+    },
+    "phi_row_val_top3": {
+      "mean": 177.4,
+      "median": 172.0,
+      "p95": 270.0
+    }
+  },
+  "reduction_vs_raw_pct": {
+    "sct_rep_chars_pct": -7.35,
+    "phi_row_top3_chars_pct": 28.69,
+    "phi_row_val_top3_chars_pct": 27.71,
+    "phi_row_top3_words_pct": 34.72,
+    "phi_row_val_top3_words_pct": 33.83,
+    "mean_rows_kept_ratio_pct": 57.17
+  },
+  "pairs_with_symbolic_tags": 191,
+  "sample_preview": {
+    "query_id": "b40b2f12-87f9-473f-8c39-8ac858e59331-3",
+    "query": "Lợi nhuận trung bình hàng ngày từ 15-06-2024 đến 19-06-2024 là bao nhiêu?",
+    "doc_id": "b40b2f12-87f9-473f-8c39-8ac858e59331",
+    "raw_chars": 389,
+    "phi_val_chars": 465,
+    "total_rows": 5,
+    "tags": [
+      "KHỚP = 2024-06-15 (2024-06-15 tại dòng 1)",
+      "KHỚP = 2024-06-19 (2024-06-19 tại dòng 5)"
+    ],
+    "phi_val_preview": "[Kiểm chứng giá trị: KHỚP = 2024-06-15 (2024-06-15 tại dòng 1) | KHỚP = 2024-06-19 (2024-06-19 tại dòng 5)]\nCấu trúc bảng: Ngày | Chi tiêu | Doanh thu | Lợi nhuận\n- Dòng 1: Ngày=2024-06-15; Chi tiêu=5,000,000 VND; Doanh thu=12,000,000 VND; Lợi nhuận=7,000,000 VND\n- Dòng 2: Ngày=2024-06-16; Chi tiêu=4,500,000 VND; Doanh thu=10,000,000 VND; Lợi nhuận=5,500,000 VND\n- Dòng 5: Ngày=2024-06-19; Chi tiêu=5,000,000 VND; Doanh thu=11,000,000 VND; Lợi nhuận=6,000,000 VND"
+  }
+}

@@ -1,0 +1,621 @@
+{
+  "benchmark_name": "Cranfield (1,400 docs, 225 queries)",
+  "num_docs": 1400,
+  "num_queries": 225,
+  "total_relevant_pairs": 1612,
+  "term_selection": {
+    "num_docs": 1400,
+    "raw_unique_terms": 6085,
+    "selected_unique_terms": 3227,
+    "retention_ratio": 0.5303,
+    "reduction_ratio": 0.4697,
+    "pruned_high_df_count": 1,
+    "pruned_low_df_count": 2857,
+    "protected_kept_count": 0,
+    "max_df_ratio": 0.5,
+    "min_df": 2,
+    "pruned_high_df_terms": [
+      {
+        "term": "flow",
+        "df": 715,
+        "df_ratio": 0.5107
+      }
+    ],
+    "top_resolution_terms": [
+      {
+        "term": "vortex",
+        "df": 31,
+        "resolution_power": 12.8611
+      },
+      {
+        "term": "pure",
+        "df": 31,
+        "resolution_power": 12.8611
+      },
+      {
+        "term": "thermodynam",
+        "df": 31,
+        "resolution_power": 12.8611
+      },
+      {
+        "term": "missil",
+        "df": 31,
+        "resolution_power": 12.8611
+      },
+      {
+        "term": "short",
+        "df": 31,
+        "resolution_power": 12.8611
+      },
+      {
+        "term": "wedg",
+        "df": 31,
+        "resolution_power": 12.8611
+      },
+      {
+        "term": "satellit",
+        "df": 31,
+        "resolution_power": 12.8611
+      },
+      {
+        "term": "reaction",
+        "df": 31,
+        "resolution_power": 12.8611
+      },
+      {
+        "term": "fact",
+        "df": 31,
+        "resolution_power": 12.8611
+      },
+      {
+        "term": "outsid",
+        "df": 31,
+        "resolution_power": 12.8611
+      },
+      {
+        "term": "concentr",
+        "df": 31,
+        "resolution_power": 12.8611
+      },
+      {
+        "term": "chart",
+        "df": 31,
+        "resolution_power": 12.8611
+      },
+      {
+        "term": "neglig",
+        "df": 31,
+        "resolution_power": 12.8611
+      },
+      {
+        "term": "enthalpi",
+        "df": 31,
+        "resolution_power": 12.8611
+      },
+      {
+        "term": "nearli",
+        "df": 31,
+        "resolution_power": 12.8611
+      },
+      {
+        "term": "blade",
+        "df": 31,
+        "resolution_power": 12.8611
+      },
+      {
+        "term": "current",
+        "df": 30,
+        "resolution_power": 12.861
+      },
+      {
+        "term": "brief",
+        "df": 30,
+        "resolution_power": 12.861
+      },
+      {
+        "term": "quit",
+        "df": 30,
+        "resolution_power": 12.861
+      },
+      {
+        "term": "fundament",
+        "df": 30,
+        "resolution_power": 12.861
+      },
+      {
+        "term": "aerofoil",
+        "df": 30,
+        "resolution_power": 12.861
+      },
+      {
+        "term": "least",
+        "df": 30,
+        "resolution_power": 12.861
+      },
+      {
+        "term": "height",
+        "df": 30,
+        "resolution_power": 12.861
+      },
+      {
+        "term": "airplan",
+        "df": 30,
+        "resolution_power": 12.861
+      },
+      {
+        "term": "knowledg",
+        "df": 30,
+        "resolution_power": 12.861
+      },
+      {
+        "term": "regim",
+        "df": 30,
+        "resolution_power": 12.861
+      },
+      {
+        "term": "plastic",
+        "df": 30,
+        "resolution_power": 12.861
+      },
+      {
+        "term": "rocket",
+        "df": 30,
+        "resolution_power": 12.861
+      },
+      {
+        "term": "place",
+        "df": 32,
+        "resolution_power": 12.859
+      },
+      {
+        "term": "step",
+        "df": 32,
+        "resolution_power": 12.859
+      }
+    ],
+    "df_histogram": {
+      "df=1": 2857,
+      "df=2..5": 1566,
+      "df=6..20": 871,
+      "df=21..100": 589,
+      "df=101..1000": 202,
+      "df>1000": 0
+    },
+    "luhn_curve_bins": [
+      {
+        "df_lo": 1,
+        "df_hi": 1,
+        "mean_df": 1.0,
+        "log10_df": 0.0,
+        "mean_rp": 4.7374,
+        "term_count": 2857
+      },
+      {
+        "df_lo": 2,
+        "df_hi": 3,
+        "mean_df": 2.31,
+        "log10_df": 0.363,
+        "mean_rp": 7.3535,
+        "term_count": 1144
+      },
+      {
+        "df_lo": 4,
+        "df_hi": 10,
+        "mean_df": 6.22,
+        "log10_df": 0.794,
+        "mean_rp": 10.3238,
+        "term_count": 906
+      },
+      {
+        "df_lo": 11,
+        "df_hi": 30,
+        "mean_df": 18.19,
+        "log10_df": 1.26,
+        "mean_rp": 12.4543,
+        "term_count": 578
+      },
+      {
+        "df_lo": 31,
+        "df_hi": 100,
+        "mean_df": 54.72,
+        "log10_df": 1.738,
+        "mean_rp": 12.4311,
+        "term_count": 398
+      },
+      {
+        "df_lo": 101,
+        "df_hi": 300,
+        "mean_df": 160.9,
+        "log10_df": 2.207,
+        "mean_rp": 9.7997,
+        "term_count": 176
+      },
+      {
+        "df_lo": 301,
+        "df_hi": 1000,
+        "mean_df": 416.23,
+        "log10_df": 2.619,
+        "mean_rp": 5.2953,
+        "term_count": 26
+      }
+    ]
+  },
+  "index_comparison": {
+    "standard_index": {
+      "index_type": "Standard Inverted Index (docID, tf)",
+      "vocab_size": 3227,
+      "total_postings": 78989,
+      "raw_int32_mb": 0.615,
+      "json_est_mb": 1.094,
+      "vbyte_compressed_mb": 0.16,
+      "savings_vs_int32_pct": 73.91,
+      "encode_time_sec": 0.087,
+      "lossless_verified": true,
+      "supports_phrases": false,
+      "supports_2d_table_coords": false,
+      "supports_numeric_range": false
+    },
+    "coordinate_index": {
+      "index_type": "Fielded Coordinate/Positional Index + Typed Value Index",
+      "num_docs": 1400,
+      "vocab_size": 3227,
+      "total_postings": 78989,
+      "total_occurrences": 128446,
+      "raw_int32_mb": 4.571,
+      "json_est_mb": 4.354,
+      "vbyte_compressed_mb": 1.154,
+      "compression_ratio_vs_int32": 0.2525,
+      "savings_vs_int32_pct": 74.75,
+      "savings_vs_json_pct": 73.49,
+      "build_time_sec": 1.242,
+      "encode_time_sec": 0.453,
+      "lossless_verified": true,
+      "typed_value_index_mb": 0.0,
+      "total_compressed_with_values_mb": 1.154,
+      "space_overhead_vs_standard_x": 7.21,
+      "supports_phrases": true,
+      "supports_2d_table_coords": true,
+      "supports_numeric_range": true
+    }
+  },
+  "summary_table": [
+    {
+      "Model": "VSM-Flat (Raw Terms)",
+      "MAP": 0.2695,
+      "P": 0.2374,
+      "R": 0.4015,
+      "F1": 0.2535,
+      "P@1": 0.32,
+      "P@5": 0.2987,
+      "P@10": 0.2151,
+      "R@5": 0.2588,
+      "R@10": 0.3615,
+      "MRR@10": 0.491,
+      "NDCG@5": 0.2816,
+      "NDCG@10": 0.3163,
+      "Avg_Ret": 15.81,
+      "Mean_ms": 2.57,
+      "P95_ms": 4.66
+    },
+    {
+      "Model": "VSM-Flat (Porter + RP)",
+      "MAP": 0.2905,
+      "P": 0.236,
+      "R": 0.4362,
+      "F1": 0.255,
+      "P@1": 0.3067,
+      "P@5": 0.312,
+      "P@10": 0.228,
+      "R@5": 0.2846,
+      "R@10": 0.3953,
+      "MRR@10": 0.5035,
+      "NDCG@5": 0.2984,
+      "NDCG@10": 0.3315,
+      "Avg_Ret": 16.88,
+      "Mean_ms": 3.63,
+      "P95_ms": 6.48
+    },
+    {
+      "Model": "QL-Dirichlet (Porter + RP)",
+      "MAP": 0.279,
+      "P": 0.2638,
+      "R": 0.3431,
+      "F1": 0.2442,
+      "P@1": 0.3556,
+      "P@5": 0.2924,
+      "P@10": 0.2129,
+      "R@5": 0.2666,
+      "R@10": 0.3652,
+      "MRR@10": 0.5244,
+      "NDCG@5": 0.2952,
+      "NDCG@10": 0.3266,
+      "Avg_Ret": 11.79,
+      "Mean_ms": 3.37,
+      "P95_ms": 5.65
+    },
+    {
+      "Model": "BM25-Flat (Raw Terms)",
+      "MAP": 0.2825,
+      "P": 0.2619,
+      "R": 0.3341,
+      "F1": 0.2455,
+      "P@1": 0.3467,
+      "P@5": 0.2987,
+      "P@10": 0.2271,
+      "R@5": 0.2637,
+      "R@10": 0.3782,
+      "MRR@10": 0.5318,
+      "NDCG@5": 0.2989,
+      "NDCG@10": 0.3368,
+      "Avg_Ret": 11.69,
+      "Mean_ms": 2.31,
+      "P95_ms": 4.31
+    },
+    {
+      "Model": "BM25-Flat (Porter + RP)",
+      "MAP": 0.3089,
+      "P": 0.2779,
+      "R": 0.3507,
+      "F1": 0.2587,
+      "P@1": 0.36,
+      "P@5": 0.3173,
+      "P@10": 0.2356,
+      "R@5": 0.2863,
+      "R@10": 0.3987,
+      "MRR@10": 0.55,
+      "NDCG@5": 0.3174,
+      "NDCG@10": 0.3596,
+      "Avg_Ret": 10.6,
+      "Mean_ms": 3.02,
+      "P95_ms": 5.29
+    },
+    {
+      "Model": "P-BM25 (+Positional Phrase)",
+      "MAP": 0.3061,
+      "P": 0.2508,
+      "R": 0.3621,
+      "F1": 0.239,
+      "P@1": 0.3644,
+      "P@5": 0.3182,
+      "P@10": 0.2369,
+      "R@5": 0.2883,
+      "R@10": 0.3997,
+      "MRR@10": 0.5532,
+      "NDCG@5": 0.3164,
+      "NDCG@10": 0.3571,
+      "Avg_Ret": 13.67,
+      "Mean_ms": 13.47,
+      "P95_ms": 35.07
+    }
+  ],
+  "significance_tests": [
+    {
+      "proposed": "BM25-Flat (Porter + RP)",
+      "baseline": "BM25-Flat (Raw Terms)",
+      "metric": "MAP",
+      "n_queries": 225,
+      "proposed_mean": 0.3089,
+      "baseline_mean": 0.2825,
+      "abs_gain": 0.0264,
+      "rel_gain_pct": 9.36,
+      "wins": 131,
+      "losses": 83,
+      "ties": 11,
+      "t_statistic": 3.4855,
+      "t_pvalue": 0.0005909,
+      "wilcoxon_pvalue": 0.0001345,
+      "significant_005": true,
+      "significance": "***"
+    },
+    {
+      "proposed": "BM25-Flat (Porter + RP)",
+      "baseline": "VSM-Flat (Porter + RP)",
+      "metric": "MAP",
+      "n_queries": 225,
+      "proposed_mean": 0.3089,
+      "baseline_mean": 0.2905,
+      "abs_gain": 0.0184,
+      "rel_gain_pct": 6.35,
+      "wins": 130,
+      "losses": 85,
+      "ties": 10,
+      "t_statistic": 2.8562,
+      "t_pvalue": 0.004691,
+      "wilcoxon_pvalue": 0.002687,
+      "significant_005": true,
+      "significance": "**"
+    },
+    {
+      "proposed": "BM25-Flat (Porter + RP)",
+      "baseline": "QL-Dirichlet (Porter + RP)",
+      "metric": "MAP",
+      "n_queries": 225,
+      "proposed_mean": 0.3089,
+      "baseline_mean": 0.279,
+      "abs_gain": 0.0299,
+      "rel_gain_pct": 10.71,
+      "wins": 144,
+      "losses": 71,
+      "ties": 10,
+      "t_statistic": 4.4296,
+      "t_pvalue": 1.477e-05,
+      "wilcoxon_pvalue": 6.723e-08,
+      "significant_005": true,
+      "significance": "***"
+    },
+    {
+      "proposed": "P-BM25 (+Positional Phrase)",
+      "baseline": "BM25-Flat (Porter + RP)",
+      "metric": "MAP",
+      "n_queries": 225,
+      "proposed_mean": 0.3061,
+      "baseline_mean": 0.3089,
+      "abs_gain": -0.0028,
+      "rel_gain_pct": -0.91,
+      "wins": 53,
+      "losses": 129,
+      "ties": 43,
+      "t_statistic": -1.6773,
+      "t_pvalue": 0.09488,
+      "wilcoxon_pvalue": 2.996e-05,
+      "significant_005": false,
+      "significance": "ns"
+    }
+  ],
+  "error_analysis": {
+    "top_wins": [
+      {
+        "query_id": "205",
+        "query": "has anyone investigated theoretically whether surface flexibility can stabilize a laminar boundary layer .",
+        "category": "cranfield",
+        "target_doc_id": "1321",
+        "baseline_rank": ">10",
+        "proposed_rank": 1,
+        "baseline_map": 0.0219,
+        "proposed_map": 0.8333,
+        "baseline_ndcg10": 0.0,
+        "proposed_ndcg10": 0.9197,
+        "top1_explanation": {
+          "doc_id": "1321",
+          "is_relevant": true,
+          "total": 19.8844,
+          "base_raw": 19.8844,
+          "base_norm": 1.0,
+          "struct": 0.0,
+          "value": 0.0,
+          "phrase": 0.0,
+          "matched_coord": "N/A",
+          "matched_values": []
+        },
+        "target_doc_snippet": "effects of a flexible boundary on hydrodynamic stability .\neffects of a flexible boundary on hydrodynamic stability . purpose of paper is to examine theoretically the use of coatings of elastic materials to prevent transition from laminar to turbulent flow . theory is extension to flexible boundary of the small-disturbance tollmien-schlichting stability theory and makes use of /tietjens function/ and other functions that occur in solution of orr-sommerfeld equation . it is shown how solutions fo"
+      },
+      {
+        "query_id": "81",
+        "query": "what are wind-tunnel corrections for a two-dimensional aerofoil mounted off-centre in a tunnel .",
+        "category": "cranfield",
+        "target_doc_id": "672",
+        "baseline_rank": 9,
+        "proposed_rank": 4,
+        "baseline_map": 0.2111,
+        "proposed_map": 0.75,
+        "baseline_ndcg10": 0.3136,
+        "proposed_ndcg10": 0.4773,
+        "top1_explanation": {
+          "doc_id": "799",
+          "is_relevant": true,
+          "total": 19.4999,
+          "base_raw": 19.4999,
+          "base_norm": 1.0,
+          "struct": 0.0,
+          "value": 0.0,
+          "phrase": 0.0,
+          "matched_coord": "N/A",
+          "matched_values": []
+        },
+        "target_doc_snippet": "tunnel interference effects .\ntunnel interference effects . the problems of solid blockage, wake blockage, lift effect, and the influence of boundary constraint at high mach number are considered in detail . corrections are given for various open and closed tunnels, rectangular, circular and octagonal, and different speeds, two and three dimensional flows, with several aerofoils and wings . other interferences include the wall boundary layer, gradient of static pressure and problems with the wor"
+      },
+      {
+        "query_id": "143",
+        "query": "what general solutions for the stresses in pressurized shells of revolution are available .",
+        "category": "cranfield",
+        "target_doc_id": "1043",
+        "baseline_rank": 5,
+        "proposed_rank": 1,
+        "baseline_map": 0.1556,
+        "proposed_map": 0.6667,
+        "baseline_ndcg10": 0.2372,
+        "proposed_ndcg10": 0.8316,
+        "top1_explanation": {
+          "doc_id": "1043",
+          "is_relevant": true,
+          "total": 15.9149,
+          "base_raw": 15.9149,
+          "base_norm": 1.0,
+          "struct": 0.0,
+          "value": 0.0,
+          "phrase": 0.0,
+          "matched_coord": "N/A",
+          "matched_values": []
+        },
+        "target_doc_snippet": "on transverse vibrations of thin, shallow elastic shells .\non transverse vibrations of thin, shallow elastic shells . a numerical analysis is given for the solution of the general equations of thin shells of revolution subjected to rotationally symmetric pressure and temperature distributions . the basic differential equations are in a very general form, which permits the geometry of the shells considered, to be specified by discrete data points . the analysis determines elastic stresses, strain"
+      }
+    ],
+    "hard_failures": [
+      {
+        "query_id": "13",
+        "query": "what is the basic mechanism of the transonic aileron buzz .",
+        "category": "cranfield",
+        "target_doc_id": "64",
+        "baseline_rank": ">10",
+        "proposed_rank": ">10",
+        "baseline_map": 0.0,
+        "proposed_map": 0.0,
+        "baseline_ndcg10": 0.0,
+        "proposed_ndcg10": 0.0,
+        "top1_explanation": {
+          "doc_id": "903",
+          "is_relevant": false,
+          "total": 15.2034,
+          "base_raw": 15.2034,
+          "base_norm": 1.0,
+          "struct": 0.0,
+          "value": 0.0,
+          "phrase": 0.0,
+          "matched_coord": "N/A",
+          "matched_values": []
+        },
+        "target_doc_snippet": "unsteady oblique interaction of a shock wave with plane disturbances .\nunsteady oblique interaction of a shock wave with plane disturbances . analysis is made of the flow field produced by oblique impingement of weak plane disturbances of arbitrary profile on a plane normal shock . three types of disturbance are considered .. moves .  the sound wave refracts either as a simple isentropic sound wave or as an attenuating isentropic pressure wave, depending on the angle between the shock and the in"
+      },
+      {
+        "query_id": "22",
+        "query": "did anyone else discover that the turbulent skin friction is not over sensitive to the nature of the variation of the viscosity with temperature .",
+        "category": "cranfield",
+        "target_doc_id": "68",
+        "baseline_rank": ">10",
+        "proposed_rank": ">10",
+        "baseline_map": 0.0,
+        "proposed_map": 0.0,
+        "baseline_ndcg10": 0.0,
+        "proposed_ndcg10": 0.0,
+        "top1_explanation": {
+          "doc_id": "125",
+          "is_relevant": false,
+          "total": 18.9324,
+          "base_raw": 18.9324,
+          "base_norm": 1.0,
+          "struct": 0.0,
+          "value": 0.0,
+          "phrase": 0.0,
+          "matched_coord": "N/A",
+          "matched_values": []
+        },
+        "target_doc_snippet": "some aspects of air-helium simulation and hypersonic approximations .\nsome aspects of air-helium simulation and hypersonic approximations . some illustrations of the differences that may be expected between results obtained in hypersonic wind tunnels that employ air and results obtained in those that employ helium as the test medium (imperfect-gas effects are not considered) are compiled and presented herein .  simple expressions are presented that demonstrate the possibility of simulating air r"
+      },
+      {
+        "query_id": "31",
+        "query": "what size of end plate can be safely used to simulate two-dimensional flow conditions over a bluff cylindrical body of finite aspect ratio .",
+        "category": "cranfield",
+        "target_doc_id": "776",
+        "baseline_rank": ">10",
+        "proposed_rank": ">10",
+        "baseline_map": 0.0,
+        "proposed_map": 0.0,
+        "baseline_ndcg10": 0.0,
+        "proposed_ndcg10": 0.0,
+        "top1_explanation": {
+          "doc_id": "751",
+          "is_relevant": false,
+          "total": 22.6801,
+          "base_raw": 22.6801,
+          "base_norm": 1.0,
+          "struct": 0.0,
+          "value": 0.0,
+          "phrase": 0.0,
+          "matched_coord": "N/A",
+          "matched_values": []
+        },
+        "target_doc_snippet": "force measurements on square and dodecagonal sectional cylinders at high reynolds numbers .\nforce measurements on square and dodecagonal sectional cylinders at high reynolds numbers . results are given of measurements in the compressed air tunnel of the forces on two cylinders, one of square cross-section and the other dodecagonal .  the tests were carried out at various reynolds numbers ranging from approximately 0.1 x 10 to 5.5 x 10, based on the distance between parallel faces ."
+      }
+    ]
+  }
+}

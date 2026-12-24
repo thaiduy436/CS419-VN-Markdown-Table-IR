@@ -1,0 +1,788 @@
+{
+  "note": "100% real documents & queries extracted directly from official GN-TRVN and Cranfield corpora (zero synthetic data).",
+  "section_2_term_selection_example": {
+    "doc_id": "5ee57e8d-723a-49f7-929c-fb6fa1661e12",
+    "raw_markdown_snippet": "Dưới đây là bảng thông tin về hàng hóa/dụng cụ y tế:\n| STT | Tên Sản Phẩm | Số Lượng | Ngày Sản Xuất | Ngày Hết Hạn | Giá (VND) | Nhà Sản Xuất | Mô Tả |\n| --- | ------------ | -------- | -------------- | ------------ | --------- | ------------ | ------ |\n| 1   | Băng Cấp Cứu | 500      | 2023-12-24     | 2025-12-24   | 5000      | Medisupply   | Băng y tế dùng một lần, thích hợp cho mọi loại vết thương nhỏ. |\n| 2   | Khẩu Trang Y Tế | 2000    | 2024-01-01     | 2026-01-01   | 2000      | Safeguard    | Chống vi khuẩn, bụi mịn, không gây kích ứng da. |\n| 3   | Thước Đo Nhiệt Độ | 100     | 2022-06-01     | 2027-06-01   | 50000     | Thermolab    | Đo chính xác, nhanh chóng, tự động tắt sau 10",
+    "num_tables": 1,
+    "table0_headers": [
+      "STT",
+      "Tên Sản Phẩm",
+      "Số Lượng",
+      "Ngày Sản Xuất",
+      "Ngày Hết Hạn",
+      "Giá (VND)",
+      "Nhà Sản Xuất",
+      "Mô Tả"
+    ],
+    "table0_stub_cols": [
+      1
+    ],
+    "table0_inferred_units": {
+      "5": "CURRENCY_VND"
+    },
+    "raw_syllable_tokens_sample": [
+      "bảng",
+      "thông",
+      "tin",
+      "hàng",
+      "hóa",
+      "dụng",
+      "cụ",
+      "y",
+      "tế",
+      "stt",
+      "tên",
+      "sản",
+      "phẩm",
+      "số",
+      "lượng",
+      "ngày",
+      "sản",
+      "xuất",
+      "ngày",
+      "hết",
+      "hạn",
+      "giá",
+      "vnd",
+      "nhà",
+      "sản",
+      "xuất",
+      "mô",
+      "tả",
+      "1",
+      "băng",
+      "cấp",
+      "cứu",
+      "500",
+      "2023-12-24",
+      "2025-12-24"
+    ],
+    "proposed_compound_canonical_tokens_sample": [
+      "bảng",
+      "thông_tin",
+      "hàng_hóa",
+      "dụng",
+      "cụ",
+      "y_tế",
+      "bảng",
+      "cung",
+      "cấp",
+      "thông_tin",
+      "chi",
+      "tiết",
+      "danh_sách",
+      "hàng_hóa",
+      "dụng",
+      "cụ",
+      "y_tế",
+      "kho",
+      "dòng",
+      "đại",
+      "diện",
+      "mặt",
+      "hàng",
+      "băng",
+      "cấp_cứu",
+      "máy",
+      "đo",
+      "huyết",
+      "áp",
+      "chúng",
+      "sắp",
+      "xếp",
+      "số_lượng",
+      "ngày",
+      "sản_xuất"
+    ],
+    "extracted_typed_values_sample": [
+      {
+        "raw": "1",
+        "val": 1.0,
+        "dim": "NUMBER",
+        "coord": "z=3,T0[r=0,c=0]"
+      },
+      {
+        "raw": "500",
+        "val": 500.0,
+        "dim": "NUMBER",
+        "coord": "z=3,T0[r=0,c=2]"
+      },
+      {
+        "raw": "2023-12-24",
+        "val": 738878.0,
+        "dim": "DATE_ORD",
+        "coord": "z=3,T0[r=0,c=3]"
+      },
+      {
+        "raw": "2023-12-24",
+        "val": 24288.0,
+        "dim": "YM_ORD",
+        "coord": "z=3,T0[r=0,c=3]"
+      },
+      {
+        "raw": "2023-12-24",
+        "val": 408.0,
+        "dim": "MD_ORD",
+        "coord": "z=3,T0[r=0,c=3]"
+      },
+      {
+        "raw": "2025-12-24",
+        "val": 739609.0,
+        "dim": "DATE_ORD",
+        "coord": "z=3,T0[r=0,c=4]"
+      },
+      {
+        "raw": "2025-12-24",
+        "val": 24312.0,
+        "dim": "YM_ORD",
+        "coord": "z=3,T0[r=0,c=4]"
+      },
+      {
+        "raw": "2025-12-24",
+        "val": 408.0,
+        "dim": "MD_ORD",
+        "coord": "z=3,T0[r=0,c=4]"
+      },
+      {
+        "raw": "5000",
+        "val": 5000.0,
+        "dim": "CURRENCY_VND",
+        "coord": "z=3,T0[r=0,c=5]"
+      },
+      {
+        "raw": "2",
+        "val": 2.0,
+        "dim": "NUMBER",
+        "coord": "z=3,T0[r=1,c=0]"
+      },
+      {
+        "raw": "2000",
+        "val": 2000.0,
+        "dim": "TIME_YEAR",
+        "coord": "z=3,T0[r=1,c=2]"
+      },
+      {
+        "raw": "2024-01-01",
+        "val": 738886.0,
+        "dim": "DATE_ORD",
+        "coord": "z=3,T0[r=1,c=3]"
+      }
+    ]
+  },
+  "section_3_models_ranking_example": {
+    "query_id": "5ee57e8d-723a-49f7-929c-fb6fa1661e12-2",
+    "query": "Liệt kê tất cả những mặt hàng mà ngày sản xuất của chúng là năm 2024, cùng với tên nhà sản xuất và mô tả sản phẩm.",
+    "target_doc_id": "5ee57e8d-723a-49f7-929c-fb6fa1661e12",
+    "model_ranks_and_scores": {
+      "VSM-Flat (Raw)": {
+        "target_rank": ">20",
+        "target_score": null,
+        "top1_doc_id": "b3517f26-f736-4c16-9a9d-91d973d38cf3",
+        "top1_score": 0.2814
+      },
+      "QL-Dirichlet (Raw, Tuned)": {
+        "target_rank": ">20",
+        "target_score": null,
+        "top1_doc_id": "b6a2fdae-c4b4-4aab-9f0c-a5a47b6ac957",
+        "top1_score": 13.1469
+      },
+      "BM25-Flat (Raw, Tuned)": {
+        "target_rank": ">20",
+        "target_score": null,
+        "top1_doc_id": "b6a2fdae-c4b4-4aab-9f0c-a5a47b6ac957",
+        "top1_score": 23.3047
+      },
+      "BM25F (Tuned Zones)": {
+        "target_rank": 1,
+        "target_score": 24.0359,
+        "top1_doc_id": "5ee57e8d-723a-49f7-929c-fb6fa1661e12",
+        "top1_score": 24.0359
+      },
+      "TSV-BM25 (+ICF-Val Full)": {
+        "target_rank": 1,
+        "target_score": 27.4178,
+        "top1_doc_id": "5ee57e8d-723a-49f7-929c-fb6fa1661e12",
+        "top1_score": 27.4178
+      }
+    },
+    "tsv_bm25_top1_breakdown": {
+      "doc_id": "5ee57e8d-723a-49f7-929c-fb6fa1661e12",
+      "is_relevant": true,
+      "total": 27.4178,
+      "base_raw": 24.0359,
+      "base_norm": 1.0,
+      "struct": 10.4251,
+      "value": 0.0,
+      "phrase": 3.7054,
+      "matched_coord": "Table 0 (row=6, col=6: 'Nhà Sản Xuất')",
+      "matched_values": []
+    }
+  },
+  "section_4_indexing_query_example": {
+    "query": "Liệt kê tất cả những mặt hàng mà ngày sản xuất của chúng là năm 2024, cùng với tên nhà sản xuất và mô tả sản phẩm.",
+    "query_plan": {
+      "tokens": [
+        "mặt",
+        "hàng",
+        "sản_xuất",
+        "chúng",
+        "năm",
+        "2024",
+        "nhà",
+        "sản_xuất",
+        "mô_tả",
+        "sản_phẩm",
+        "year:2024"
+      ],
+      "phrases": [
+        [
+          "mặt",
+          "hàng"
+        ],
+        [
+          "năm",
+          "2024"
+        ],
+        [
+          "nhà",
+          "sản_xuất"
+        ],
+        [
+          "mô_tả",
+          "sản_phẩm"
+        ]
+      ],
+      "value_constraints": [
+        {
+          "raw": "2024",
+          "val": 2024.0,
+          "high": null,
+          "dim": "TIME_YEAR",
+          "cmp": 0
+        }
+      ],
+      "category": "value_numeric"
+    },
+    "posting_and_compression_trace": {
+      "term": "mặt",
+      "df": 7282,
+      "cf": 12539,
+      "idf": 1.814,
+      "first_8_doc_ids": [
+        47,
+        74,
+        82,
+        104,
+        123,
+        125,
+        132,
+        154
+      ],
+      "delta_gaps": [
+        47,
+        27,
+        8,
+        22,
+        19,
+        2,
+        7,
+        22
+      ],
+      "standard_posting_bytes": 14566,
+      "coordinate_posting_bytes": 113671,
+      "vbyte_hex_preview_32B": "88 AF 83 83 80 80 80 83 80 80 80 80 87 80 80 80 80 89 80 80 80 80 93 9B 81 80 80 80 81 81 83 81",
+      "coordinate_entries_preview": [
+        {
+          "doc_int_id": 47,
+          "tf": 3,
+          "zone_tfs": [
+            3,
+            0,
+            0,
+            0
+          ],
+          "occurrences_first_3": [
+            [
+              0,
+              -1,
+              -1,
+              -1,
+              7
+            ],
+            [
+              0,
+              -1,
+              -1,
+              -1,
+              16
+            ],
+            [
+              0,
+              -1,
+              -1,
+              -1,
+              35
+            ]
+          ]
+        },
+        {
+          "doc_int_id": 74,
+          "tf": 1,
+          "zone_tfs": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "occurrences_first_3": [
+            [
+              3,
+              0,
+              1,
+              4,
+              3
+            ]
+          ]
+        },
+        {
+          "doc_int_id": 82,
+          "tf": 1,
+          "zone_tfs": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "occurrences_first_3": [
+            [
+              0,
+              -1,
+              -1,
+              -1,
+              13
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  "section_5_gntrvn_error_analysis": {
+    "top_wins": [
+      {
+        "query_id": "5ee57e8d-723a-49f7-929c-fb6fa1661e12-2",
+        "query": "Liệt kê tất cả những mặt hàng mà ngày sản xuất của chúng là năm 2024, cùng với tên nhà sản xuất và mô tả sản phẩm.",
+        "category": "value_numeric",
+        "target_doc_id": "5ee57e8d-723a-49f7-929c-fb6fa1661e12",
+        "baseline_rank": ">10",
+        "proposed_rank": 1,
+        "baseline_map": 0.0,
+        "proposed_map": 1.0,
+        "baseline_ndcg10": 0.0,
+        "proposed_ndcg10": 1.0,
+        "top1_explanation": {
+          "doc_id": "5ee57e8d-723a-49f7-929c-fb6fa1661e12",
+          "is_relevant": true,
+          "total": 27.4178,
+          "base_raw": 24.0359,
+          "base_norm": 1.0,
+          "struct": 10.4251,
+          "value": 0.0,
+          "phrase": 3.7054,
+          "matched_coord": "Table 0 (row=6, col=6: 'Nhà Sản Xuất')",
+          "matched_values": []
+        },
+        "target_doc_snippet": "Dưới đây là bảng thông tin về hàng hóa/dụng cụ y tế:\n| STT | Tên Sản Phẩm | Số Lượng | Ngày Sản Xuất | Ngày Hết Hạn | Giá (VND) | Nhà Sản Xuất | Mô Tả |\n| --- | ------------ | -------- | -------------- | ------------ | --------- | ------------ | ------ |\n| 1   | Băng Cấp Cứu | 500      | 2023-12-24     | 2025-12-24   | 5000      | Medisupply   | Băng y tế dùng một lần, thích hợp cho mọi loại vết thương nhỏ. |\n| 2   | Khẩu Trang Y Tế | 2000    | 2024-01-01     | 2026-01-01   | 2000      | Safegua"
+      },
+      {
+        "query_id": "8a171875-7b1f-4060-ad94-838f97e8e689-1",
+        "query": "Khách hàng nào đã đặt mua sản phẩm nhưng chưa nhận được hàng và phản hồi của họ về dịch vụ của chúng ta là gì?",
+        "category": "structural",
+        "target_doc_id": "8a171875-7b1f-4060-ad94-838f97e8e689",
+        "baseline_rank": ">10",
+        "proposed_rank": 1,
+        "baseline_map": 0.0213,
+        "proposed_map": 1.0,
+        "baseline_ndcg10": 0.0,
+        "proposed_ndcg10": 1.0,
+        "top1_explanation": {
+          "doc_id": "8a171875-7b1f-4060-ad94-838f97e8e689",
+          "is_relevant": true,
+          "total": 28.6282,
+          "base_raw": 24.1753,
+          "base_norm": 1.0,
+          "struct": 16.3765,
+          "value": 0.0,
+          "phrase": 3.3644,
+          "matched_coord": "Table 0 (row=4, col=5: 'Phản hồi')",
+          "matched_values": []
+        },
+        "target_doc_snippet": "Dưới đây là bảng \"Quản lý khách hàng\" theo yêu cầu của bạn:\n| ID Khách hàng | Tên Khách hàng | Số Điện Thoại | Email | Ghi chú Giao dịch | Phản hồi | Yêu cầu Dịch vụ | Trạng thái Xử lý |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n| 001 | Nguyễn Văn A | 0987654321 | nguyenvana@gmail.com | Đã mua sản phẩm A, yêu cầu tư vấn thêm về sản phẩm B | Hài lòng với chất lượng dịch vụ | Cần hỗ trợ kỹ thuật cho sản phẩm A | Đang xử lý |\n| 002 | Trần Thị B | 0912345678 | tranthib@gmail.com | Đã đặt mua"
+      },
+      {
+        "query_id": "009f3131-b90c-4b0f-a60d-c4dbfeaf1eda-0",
+        "query": "Theo thời gian phản hồi cuối cùng, khách hàng nào đã phản hồi đầu tiên và nội dung phản hồi của họ là gì?",
+        "category": "structural",
+        "target_doc_id": "009f3131-b90c-4b0f-a60d-c4dbfeaf1eda",
+        "baseline_rank": ">10",
+        "proposed_rank": 1,
+        "baseline_map": 0.0323,
+        "proposed_map": 1.0,
+        "baseline_ndcg10": 0.0,
+        "proposed_ndcg10": 1.0,
+        "top1_explanation": {
+          "doc_id": "009f3131-b90c-4b0f-a60d-c4dbfeaf1eda",
+          "is_relevant": true,
+          "total": 25.5057,
+          "base_raw": 20.8423,
+          "base_norm": 0.9861,
+          "struct": 11.1525,
+          "value": 0.0,
+          "phrase": 6.9511,
+          "matched_coord": "Table 0 (row=3, col=5: 'Thời Gian Phản Hồi Cuối Cùng')",
+          "matched_values": []
+        },
+        "target_doc_snippet": "Dưới đây là bảng thông tin liên lạc và phản hồi của khách hàng theo yêu cầu:\n| STT | Tên Khách Hàng | Số Điện Thoại | Email | Gói Dịch Vụ Đang Sử Dụng | Thời Gian Phản Hồi Cuối Cùng | Nội Dung Phản Hồi |\n| --- | --- | --- | --- | --- | --- | --- |\n| 1 | Nguyễn Văn A | 0987654321 | nguyenvana@gmail.com | Gói dịch vụ VIP | 2024-06-20 12:30:00 | Khách hàng hài lòng với chất lượng dịch vụ, yêu cầu mở rộng thêm chức năng. |\n| 2 | Trần Thị B | 0912345678 | tranthib@gmail.com | Gói dịch vụ Standard | 2"
+      },
+      {
+        "query_id": "5bbe7cba-3695-4a6c-99ac-a8a387161c23-2",
+        "query": "Có bao nhiêu giáo dân nữ trong danh sách và họ sinh vào thời gian nào?",
+        "category": "structural",
+        "target_doc_id": "5bbe7cba-3695-4a6c-99ac-a8a387161c23",
+        "baseline_rank": ">10",
+        "proposed_rank": 1,
+        "baseline_map": 0.0323,
+        "proposed_map": 1.0,
+        "baseline_ndcg10": 0.0,
+        "proposed_ndcg10": 1.0,
+        "top1_explanation": {
+          "doc_id": "5bbe7cba-3695-4a6c-99ac-a8a387161c23",
+          "is_relevant": true,
+          "total": 26.6341,
+          "base_raw": 22.6004,
+          "base_norm": 1.0,
+          "struct": 14.2104,
+          "value": 0.0,
+          "phrase": 3.4046,
+          "matched_coord": "Table 0 (row=3, col=1: 'Tên Giáo Dân')",
+          "matched_values": []
+        },
+        "target_doc_snippet": "Dưới đây là bảng quản lý giáo dân mà bạn yêu cầu:\n|STT| Tên Giáo Dân | Giới Tính | Ngày Sinh | Địa Chỉ | Tình Trạng Tham Gia |\n|---|---|---|---|---|---|\n|1| Nguyễn Văn A| Nam| 1980-05-03| Hà Nội| Tham gia đều đặn|\n|2| Trần Thị B| Nữ| 1975-09-12| Đà Nẵng| Thỉnh thoảng tham gia|\n|3| Lê Văn C| Nam| 1990-12-24| Hồ Chí Minh| Đóng góp tích cực|\n|4| Phạm Thị D| Nữ| 1985-07-11| Hải Phòng| Chưa tham gia thường xuyên|"
+      },
+      {
+        "query_id": "d45ec9e6-f45d-449a-9ee8-80eeac7b42cb-2",
+        "query": "Khách hàng nào đã mua cả sản phẩm 1, sản phẩm 3 và sản phẩm 5?",
+        "category": "value_numeric",
+        "target_doc_id": "d45ec9e6-f45d-449a-9ee8-80eeac7b42cb",
+        "baseline_rank": ">10",
+        "proposed_rank": 1,
+        "baseline_map": 0.0385,
+        "proposed_map": 1.0,
+        "baseline_ndcg10": 0.0,
+        "proposed_ndcg10": 1.0,
+        "top1_explanation": {
+          "doc_id": "d45ec9e6-f45d-449a-9ee8-80eeac7b42cb",
+          "is_relevant": true,
+          "total": 15.7496,
+          "base_raw": 11.8638,
+          "base_norm": 0.9305,
+          "struct": 7.5849,
+          "value": 3.9518,
+          "phrase": 3.3806,
+          "matched_coord": "Table 0 (row=6, col=2: 'Lịch Sử Mua Hàng')",
+          "matched_values": [
+            "1 ↔ 1 (NUMBER @ T0[r=0,c=2], ICF=1.29, m=0.84)",
+            "3 ↔ 3 (NUMBER @ T0[r=6,c=2], ICF=1.41, m=1.00)",
+            "5 ↔ 5 (NUMBER @ T0[r=6,c=2], ICF=1.46, m=1.00)"
+          ]
+        },
+        "target_doc_snippet": "Dưới đây là bảng \"Quản lý Khách hàng\" theo yêu cầu:\n| Mã Khách Hàng | Tên Khách Hàng | Lịch Sử Mua Hàng | Tổng Số Tiền Đã Mua | Phản Hồi Gần Đây | Ngày Phản Hồi |\n| --- | --- | --- | --- | --- | --- |\n| 001 | Nguyễn Văn A | Sản phẩm 1, Sản phẩm 3 | 5000000 | Chất lượng sản phẩm tốt, giao hàng nhanh | 2024-06-19 |\n| 002 | Trần Thị B | Sản phẩm 2, Sản phẩm 4 | 7000000 | Dịch vụ khách hàng cần cải thiện | 2024-06-18 |\n| 003 | Lê Minh C | Sản phẩm 1, Sản phẩm 5 | 6000000 | Rất hài lòng với dịch vụ v"
+      }
+    ],
+    "hard_failures": [
+      {
+        "query_id": "b40b2f12-87f9-473f-8c39-8ac858e59331-3",
+        "query": "Lợi nhuận trung bình hàng ngày từ 15-06-2024 đến 19-06-2024 là bao nhiêu?",
+        "category": "value_numeric",
+        "target_doc_id": "b40b2f12-87f9-473f-8c39-8ac858e59331",
+        "baseline_rank": ">10",
+        "proposed_rank": ">10",
+        "baseline_map": 0.0,
+        "proposed_map": 0.0,
+        "baseline_ndcg10": 0.0,
+        "proposed_ndcg10": 0.0,
+        "top1_explanation": {
+          "doc_id": "62503d07-6806-4adc-beb9-d63e2c8743cf",
+          "is_relevant": false,
+          "total": 44.2894,
+          "base_raw": 38.2845,
+          "base_norm": 1.0,
+          "struct": 20.5757,
+          "value": 3.932,
+          "phrase": 2.0291,
+          "matched_coord": "Table 0 (row=1, col=3: 'Lợi Nhuận')",
+          "matched_values": [
+            "15-06-2024 ↔ 15-06-2024 (DATE_ORD @ T0[r=5,c=0], ICF=2.34, m=0.59)",
+            "19-06-2024 ↔ 19-06-2024 (DATE_ORD @ T0[r=1,c=0], ICF=2.99, m=0.85)"
+          ]
+        },
+        "target_doc_snippet": "| Ngày | Chi tiêu | Doanh thu | Lợi nhuận |\n| --- | --- | --- | --- |\n| 2024-06-15 | 5,000,000 VND | 12,000,000 VND | 7,000,000 VND |\n| 2024-06-16 | 4,500,000 VND | 10,000,000 VND | 5,500,000 VND |\n| 2024-06-17 | 6,000,000 VND | 15,000,000 VND | 9,000,000 VND |\n| 2024-06-18 | 5,500,000 VND | 13,000,000 VND | 7,500,000 VND |\n| 2024-06-19 | 5,000,000 VND | 11,000,000 VND | 6,000,000 VND |"
+      },
+      {
+        "query_id": "55a7bd36-66b4-4612-b647-8cc66707469b-0",
+        "query": "Sản phẩm nào sắp hết hàng và cần phải nhập thêm hàng sớm?",
+        "category": "text_only",
+        "target_doc_id": "55a7bd36-66b4-4612-b647-8cc66707469b",
+        "baseline_rank": ">10",
+        "proposed_rank": ">10",
+        "baseline_map": 0.0,
+        "proposed_map": 0.0,
+        "baseline_ndcg10": 0.0,
+        "proposed_ndcg10": 0.0,
+        "top1_explanation": {
+          "doc_id": "b2020210-a831-4f5c-a1cd-6a187b6f9867",
+          "is_relevant": false,
+          "total": 23.8854,
+          "base_raw": 19.2869,
+          "base_norm": 0.9882,
+          "struct": 13.5845,
+          "value": 0.0,
+          "phrase": 5.376,
+          "matched_coord": "Table 0 (row=2, col=6: 'Dự kiến nhập hàng tiếp theo')",
+          "matched_values": []
+        },
+        "target_doc_snippet": "Dưới đây là bảng \"Tình trạng Hàng hóa Kho\" với thông tin cụ thể:\n| Mã Sản Phẩm | Tên Sản Phẩm | Số Lượng | Tình Trạng |\n|--- | --- | --- | --- |\n| SP001 | Máy tính xách tay Dell | 25 | Còn hàng |\n| SP002 | Điện thoại di động Samsung | 40 | Còn hàng |\n| SP003 | Loa không dây Sony | 10 | Sắp hết hàng |\n| SP004 | Tai nghe Bluetooth Apple | 60 | Còn hàng |\n| SP005 | Máy ảnh Canon | 5 | Hết hàng |\n| SP006 | Máy chiếu Epson | 15 | Còn hàng |"
+      },
+      {
+        "query_id": "d79e2a7f-42e9-4eeb-9ce3-70a2d30e1b06-0",
+        "query": "Dựa vào thông tin bảng, đoạn đường nào cần sự chú ý và hành động khẩn cấp nhất?",
+        "category": "text_only",
+        "target_doc_id": "d79e2a7f-42e9-4eeb-9ce3-70a2d30e1b06",
+        "baseline_rank": ">10",
+        "proposed_rank": ">10",
+        "baseline_map": 0.0417,
+        "proposed_map": 0.0,
+        "baseline_ndcg10": 0.0,
+        "proposed_ndcg10": 0.0,
+        "top1_explanation": {
+          "doc_id": "817977b7-5351-4c31-8f61-017c549cc819",
+          "is_relevant": false,
+          "total": 25.2987,
+          "base_raw": 22.0312,
+          "base_norm": 1.0,
+          "struct": 11.73,
+          "value": 0.0,
+          "phrase": 2.6327,
+          "matched_coord": "Table 0 (row=0, col=6: 'Liên Hệ Khẩn Cấp')",
+          "matched_values": []
+        },
+        "target_doc_snippet": "| Vị trí đo | Cường độ (MPa) | Ghi chú |\n| --- | --- | --- |\n| Đường cao tốc TP.HCM - Long Thành - Dầu Giây, Km 15+200 | 35.6 | Cường độ mặt đường đạt chuẩn |\n| Đường tỉnh lộ 743, Km 4+800 | 22.3 | Cần kiểm tra và bảo dưỡng định kỳ |\n| Đường quốc lộ 1A, Km 1020+500 | 18.4 | Cường độ thấp, cần cải tạo ngay |\nBảng trên liệt kê cường độ của ba vị trí mặt đường khác nhau được đo tại Việt Nam. Đường cao tốc TP.HCM - Long Thành - Dầu Giây tại Km 15+200 cho thấy cường độ đạt 35.6 MPa, chứng tỏ chất lượ"
+      },
+      {
+        "query_id": "7ff0eb6e-35e5-4435-87ac-bc8bd747ab95-1",
+        "query": "Số lượng tổng cộng của tất cả các sản phẩm trong kho hiện nay là bao nhiêu?",
+        "category": "structural",
+        "target_doc_id": "7ff0eb6e-35e5-4435-87ac-bc8bd747ab95",
+        "baseline_rank": ">10",
+        "proposed_rank": ">10",
+        "baseline_map": 0.0,
+        "proposed_map": 0.0,
+        "baseline_ndcg10": 0.0,
+        "proposed_ndcg10": 0.0,
+        "top1_explanation": {
+          "doc_id": "acd8cd7d-8e29-48a7-9db3-d3942ef8e673",
+          "is_relevant": false,
+          "total": 16.9383,
+          "base_raw": 14.4256,
+          "base_norm": 0.9466,
+          "struct": 5.4907,
+          "value": 0.0,
+          "phrase": 4.0415,
+          "matched_coord": "Table 0 (row=0, col=2: 'Kho')",
+          "matched_values": []
+        },
+        "target_doc_snippet": "| Mã Sản Phẩm | Tên Sản Phẩm | Số Lượng | Ngày Hạn Dùng | Tình Trạng |\n|--- |--- |--- |--- |--- |\n| SP001 | Bánh Mì Pháp | 250 | 2024-08-30 | Còn Hàng |\n| SP002 | Sữa Chua Vinamilk | 150 | 2024-07-15 | Còn Hàng |\n| SP003 | Trái Cây Hộp Quà | 100 | 2024-06-25 | Còn Hàng |\n| SP004 | Bia Heineken | 300 | 2025-05-20 | Còn Hàng |\n| SP005 | Nước Ngọt Pepsi | 200 | 2024-12-10 | Còn Hàng |\n| SP006 | Kẹo Sôcôla Ferrero | 120 | 2024-10-01 | Còn Hàng |\nBảng trên cho thấy tình hình quản lý hàng hóa trong kh"
+      },
+      {
+        "query_id": "497fe096-bea4-43b0-ad94-0c3a430b0408-0",
+        "query": "Có những ngày nào mà mức độ cải thiện được đánh giá là \"Rất cao\"?",
+        "category": "structural",
+        "target_doc_id": "497fe096-bea4-43b0-ad94-0c3a430b0408",
+        "baseline_rank": ">10",
+        "proposed_rank": ">10",
+        "baseline_map": 0.0,
+        "proposed_map": 0.0,
+        "baseline_ndcg10": 0.0,
+        "proposed_ndcg10": 0.0,
+        "top1_explanation": {
+          "doc_id": "546f391f-01e1-4e78-86f3-d87a8d262fa6",
+          "is_relevant": false,
+          "total": 15.8002,
+          "base_raw": 13.9049,
+          "base_norm": 1.0,
+          "struct": 9.4767,
+          "value": 0.0,
+          "phrase": 0.0,
+          "matched_coord": "Table 0 (row=0, col=8: 'Mức độ hài lòng')",
+          "matched_values": []
+        },
+        "target_doc_snippet": "| Ngày       | Số lượng học sinh trước dự án | Số lượng học sinh sau dự án | Tăng/giảm | Tỷ lệ tăng/giảm (%) | Mức độ cải thiện | Ghi chú |\n|------------|--------------------------------|-------------------------------|-----------|----------------------|------------------|---------|\n| 2024-06-10 | 150                            | 170                           | +20       | +13.33               | Cao              |         |\n| 2024-06-11 | 160                            | 185                     "
+      }
+    ]
+  },
+  "section_5_cranfield_error_analysis": {
+    "top_wins": [
+      {
+        "query_id": "205",
+        "query": "has anyone investigated theoretically whether surface flexibility can stabilize a laminar boundary layer .",
+        "category": "cranfield",
+        "target_doc_id": "1321",
+        "baseline_rank": ">10",
+        "proposed_rank": 1,
+        "baseline_map": 0.0219,
+        "proposed_map": 0.8333,
+        "baseline_ndcg10": 0.0,
+        "proposed_ndcg10": 0.9197,
+        "top1_explanation": {
+          "doc_id": "1321",
+          "is_relevant": true,
+          "total": 19.8844,
+          "base_raw": 19.8844,
+          "base_norm": 1.0,
+          "struct": 0.0,
+          "value": 0.0,
+          "phrase": 0.0,
+          "matched_coord": "N/A",
+          "matched_values": []
+        },
+        "target_doc_snippet": "effects of a flexible boundary on hydrodynamic stability .\neffects of a flexible boundary on hydrodynamic stability . purpose of paper is to examine theoretically the use of coatings of elastic materials to prevent transition from laminar to turbulent flow . theory is extension to flexible boundary of the small-disturbance tollmien-schlichting stability theory and makes use of /tietjens function/ and other functions that occur in solution of orr-sommerfeld equation . it is shown how solutions fo"
+      },
+      {
+        "query_id": "81",
+        "query": "what are wind-tunnel corrections for a two-dimensional aerofoil mounted off-centre in a tunnel .",
+        "category": "cranfield",
+        "target_doc_id": "672",
+        "baseline_rank": 9,
+        "proposed_rank": 4,
+        "baseline_map": 0.2111,
+        "proposed_map": 0.75,
+        "baseline_ndcg10": 0.3136,
+        "proposed_ndcg10": 0.4773,
+        "top1_explanation": {
+          "doc_id": "799",
+          "is_relevant": true,
+          "total": 19.4999,
+          "base_raw": 19.4999,
+          "base_norm": 1.0,
+          "struct": 0.0,
+          "value": 0.0,
+          "phrase": 0.0,
+          "matched_coord": "N/A",
+          "matched_values": []
+        },
+        "target_doc_snippet": "tunnel interference effects .\ntunnel interference effects . the problems of solid blockage, wake blockage, lift effect, and the influence of boundary constraint at high mach number are considered in detail . corrections are given for various open and closed tunnels, rectangular, circular and octagonal, and different speeds, two and three dimensional flows, with several aerofoils and wings . other interferences include the wall boundary layer, gradient of static pressure and problems with the wor"
+      },
+      {
+        "query_id": "143",
+        "query": "what general solutions for the stresses in pressurized shells of revolution are available .",
+        "category": "cranfield",
+        "target_doc_id": "1043",
+        "baseline_rank": 5,
+        "proposed_rank": 1,
+        "baseline_map": 0.1556,
+        "proposed_map": 0.6667,
+        "baseline_ndcg10": 0.2372,
+        "proposed_ndcg10": 0.8316,
+        "top1_explanation": {
+          "doc_id": "1043",
+          "is_relevant": true,
+          "total": 15.9149,
+          "base_raw": 15.9149,
+          "base_norm": 1.0,
+          "struct": 0.0,
+          "value": 0.0,
+          "phrase": 0.0,
+          "matched_coord": "N/A",
+          "matched_values": []
+        },
+        "target_doc_snippet": "on transverse vibrations of thin, shallow elastic shells .\non transverse vibrations of thin, shallow elastic shells . a numerical analysis is given for the solution of the general equations of thin shells of revolution subjected to rotationally symmetric pressure and temperature distributions . the basic differential equations are in a very general form, which permits the geometry of the shells considered, to be specified by discrete data points . the analysis determines elastic stresses, strain"
+      }
+    ],
+    "hard_failures": [
+      {
+        "query_id": "13",
+        "query": "what is the basic mechanism of the transonic aileron buzz .",
+        "category": "cranfield",
+        "target_doc_id": "64",
+        "baseline_rank": ">10",
+        "proposed_rank": ">10",
+        "baseline_map": 0.0,
+        "proposed_map": 0.0,
+        "baseline_ndcg10": 0.0,
+        "proposed_ndcg10": 0.0,
+        "top1_explanation": {
+          "doc_id": "903",
+          "is_relevant": false,
+          "total": 15.2034,
+          "base_raw": 15.2034,
+          "base_norm": 1.0,
+          "struct": 0.0,
+          "value": 0.0,
+          "phrase": 0.0,
+          "matched_coord": "N/A",
+          "matched_values": []
+        },
+        "target_doc_snippet": "unsteady oblique interaction of a shock wave with plane disturbances .\nunsteady oblique interaction of a shock wave with plane disturbances . analysis is made of the flow field produced by oblique impingement of weak plane disturbances of arbitrary profile on a plane normal shock . three types of disturbance are considered .. moves .  the sound wave refracts either as a simple isentropic sound wave or as an attenuating isentropic pressure wave, depending on the angle between the shock and the in"
+      },
+      {
+        "query_id": "22",
+        "query": "did anyone else discover that the turbulent skin friction is not over sensitive to the nature of the variation of the viscosity with temperature .",
+        "category": "cranfield",
+        "target_doc_id": "68",
+        "baseline_rank": ">10",
+        "proposed_rank": ">10",
+        "baseline_map": 0.0,
+        "proposed_map": 0.0,
+        "baseline_ndcg10": 0.0,
+        "proposed_ndcg10": 0.0,
+        "top1_explanation": {
+          "doc_id": "125",
+          "is_relevant": false,
+          "total": 18.9324,
+          "base_raw": 18.9324,
+          "base_norm": 1.0,
+          "struct": 0.0,
+          "value": 0.0,
+          "phrase": 0.0,
+          "matched_coord": "N/A",
+          "matched_values": []
+        },
+        "target_doc_snippet": "some aspects of air-helium simulation and hypersonic approximations .\nsome aspects of air-helium simulation and hypersonic approximations . some illustrations of the differences that may be expected between results obtained in hypersonic wind tunnels that employ air and results obtained in those that employ helium as the test medium (imperfect-gas effects are not considered) are compiled and presented herein .  simple expressions are presented that demonstrate the possibility of simulating air r"
+      },
+      {
+        "query_id": "31",
+        "query": "what size of end plate can be safely used to simulate two-dimensional flow conditions over a bluff cylindrical body of finite aspect ratio .",
+        "category": "cranfield",
+        "target_doc_id": "776",
+        "baseline_rank": ">10",
+        "proposed_rank": ">10",
+        "baseline_map": 0.0,
+        "proposed_map": 0.0,
+        "baseline_ndcg10": 0.0,
+        "proposed_ndcg10": 0.0,
+        "top1_explanation": {
+          "doc_id": "751",
+          "is_relevant": false,
+          "total": 22.6801,
+          "base_raw": 22.6801,
+          "base_norm": 1.0,
+          "struct": 0.0,
+          "value": 0.0,
+          "phrase": 0.0,
+          "matched_coord": "N/A",
+          "matched_values": []
+        },
+        "target_doc_snippet": "force measurements on square and dodecagonal sectional cylinders at high reynolds numbers .\nforce measurements on square and dodecagonal sectional cylinders at high reynolds numbers . results are given of measurements in the compressed air tunnel of the forces on two cylinders, one of square cross-section and the other dodecagonal .  the tests were carried out at various reynolds numbers ranging from approximately 0.1 x 10 to 5.5 x 10, based on the distance between parallel faces ."
+      }
+    ]
+  }
+}
